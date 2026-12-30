@@ -13,6 +13,7 @@ An uncensored (relaxed-moderation) Wan 3.0 API wrapper. The most comprehensive P
 
 ## Related Projects
 
+- [Wan Spicy API on Hugging Face](https://huggingface.co/Muapi/Wan-Spicy-API) — model card, pricing and OpenAPI file
 - [Spicy AI Video Generator API](https://github.com/Anil-matcha/Spicy-AI-Video-Generator-API) — compare spicy video endpoints across Seedance 2.5/2, Wan 3.0 and MiniMax H3 in one guide.
 - [Wan-3.0-API](https://github.com/Anil-matcha/Wan-3.0-API) — Python SDK and MCP server for the standard-moderation Wan 3.0 API.
 - [Wan-3.0-Prime-API](https://github.com/Anil-matcha/Wan-3.0-Prime-API) — Python SDK and MCP server for the higher-fidelity Wan 3.0 Prime tier.
